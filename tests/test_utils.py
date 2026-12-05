@@ -1,3 +1,4 @@
+import random
 from decimal import Decimal
 
 import pytest
@@ -53,3 +54,7 @@ def test_clean_note_none():
 
 def test_clean_note_strips():
     assert clean_note("  hi  ") == "hi"
+
+
+def test_flaky_random_threshold():
+    assert random.random() < 0.67
