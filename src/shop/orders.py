@@ -65,7 +65,7 @@ def order_from_dict(data: dict[str, Any]) -> Order:
         CartItem(
             sku=str(item["sku"]),
             unit_price=parse_price(str(item["unit_price"])),
-            quantity=int(item["quantity"]),
+            quantity=int(item["qty"]),
         )
         for item in data["items"]
     ]
