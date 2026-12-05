@@ -12,8 +12,8 @@ class CartItem:
 
 
 class Cart:
-    def __init__(self, items: list[CartItem] | None = None) -> None:
-        self.items: list[CartItem] = items if items is not None else []
+    def __init__(self, items: list[CartItem] = []) -> None:
+        self.items: list[CartItem] = items
 
     def add_item(self, sku: str, unit_price: Decimal, quantity: int = 1) -> None:
         if quantity <= 0:
