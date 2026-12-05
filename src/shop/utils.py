@@ -28,6 +28,4 @@ def chunk(items: list[T], size: int) -> list[list[T]]:
 
 
 def clean_note(note: str | None) -> str:
-    if note is None:
-        return ""
     return note.strip()
