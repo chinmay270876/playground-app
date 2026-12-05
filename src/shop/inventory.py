@@ -22,7 +22,7 @@ class Inventory:
         return self._stock.get(sku, 0)
 
     def has_stock(self, sku: str, qty: int) -> bool:
-        return self.available(sku) >= qty
+        return self.available(sku) > qty
 
     def low_stock(self, threshold: int = 5) -> list[str]:
         return sorted(sku for sku, qty in self._stock.items() if qty <= threshold)
